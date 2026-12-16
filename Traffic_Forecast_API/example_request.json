@@ -1,0 +1,25 @@
+{
+  "origin": "2018-02-04T10:00:00",
+  "history": [
+    {
+      "timestamp": "2018-01-28T11:00:00",
+      "vehicles": 4065
+    },
+    {
+      "timestamp": "2018-02-03T11:00:00",
+      "vehicles": 3838
+    },
+    {
+      "timestamp": "2018-02-04T08:00:00",
+      "vehicles": 1857
+    },
+    {
+      "timestamp": "2018-02-04T09:00:00",
+      "vehicles": 2449
+    },
+    {
+      "timestamp": "2018-02-04T10:00:00",
+      "vehicles": 3225
+    }
+  ]
+}
